@@ -1,4 +1,4 @@
-// LS Logistic Services : site behaviour (no build step, no dependencies)
+// Integralis : site behaviour (no build step, no dependencies)
 
 document.addEventListener("DOMContentLoaded", function () {
   initMobileNav();
@@ -18,17 +18,17 @@ function initHeroCorridor() {
   // Real team photos alternated with brand-coloured tiles, so the corridor
   // reads as photography grounded in the brand rather than a wall of photos.
   var TILES = [
-    { src: "assets/img/team-nettoyage-bureaux.jpg" },
-    { gradient: "linear-gradient(160deg, #ff6a13, #e2570a 70%, #131210)" },
-    { src: "assets/img/team-bricolage-petits-travaux.jpg" },
-    { gradient: "linear-gradient(145deg, #131210, #2b2822 60%, #6b665c)" },
-    { src: "assets/img/team-nettoyage-copropriete.jpg" },
-    { gradient: "linear-gradient(200deg, #e2570a, #131210)" },
-    { src: "assets/img/team-jardinage-entretien.jpg" },
-    { gradient: "linear-gradient(155deg, #2b2822, #131210 40%, #e2570a 140%)" },
+    { src: "assets/img/integralis-copropriete.webp" },
+    { gradient: "linear-gradient(160deg, #2f8a45, #25723a 70%, #062a57)" },
+    { src: "assets/img/integralis-jardinage-pelouse.webp" },
+    { gradient: "linear-gradient(145deg, #062a57, #0d3d78 60%, #5a6676)" },
+    { src: "assets/img/integralis-entree-sortie.webp" },
+    { gradient: "linear-gradient(200deg, #25723a, #062a57)" },
     { src: "assets/img/team-nettoyage-fin-chantier.jpg" },
-    { src: "assets/img/team-bricolage-montage.jpg" },
-    { src: "assets/img/team-jardinage-amenagement.jpg" },
+    { gradient: "linear-gradient(155deg, #0d3d78, #062a57 40%, #25723a 140%)" },
+    { src: "assets/img/integralis-jardinage-haie.webp" },
+    { src: "assets/img/integralis-copropriete.webp" },
+    { src: "assets/img/integralis-entree-sortie.webp" },
   ];
 
   window.initImageCorridor(el, { images: TILES, cards: 11, speed: 22, axis: 55 });
