@@ -6,14 +6,18 @@
 :root {
   --ink: #062a57;
   --ink-soft: #0d3d78;
-  --paper: #f7f9fc;
-  --paper-alt: #edf2f8;
+  --paper: #0a0a0b;
+  --paper-alt: #111214;
+  --surface: #17181b;
+  --text: #f2f4f7;
+  --text-soft: #d3d8df;
+  --black: #000000;
   --orange: #2f8a45;
-  --orange-deep: #25723a;
-  --orange-tint: #e7f3ea;
-  --line: #dde5ef;
-  --gray: #5a6676;
-  --gray-light: #8a95a5;
+  --orange-deep: #4caf50;
+  --orange-tint: rgba(76, 175, 80, 0.14);
+  --line: #26282d;
+  --gray: #a3abb7;
+  --gray-light: #7b8491;
   --white: #ffffff;
 
   --radius-sm: 8px;
@@ -21,9 +25,9 @@
   --radius-lg: 28px;
   --radius-pill: 999px;
 
-  --shadow-sm: 0 6px 20px -10px rgba(6, 30, 64, 0.18);
-  --shadow-md: 0 24px 60px -24px rgba(6, 30, 64, 0.3);
-  --shadow-lg: 0 40px 90px -30px rgba(6, 30, 64, 0.38);
+  --shadow-sm: 0 6px 20px -10px rgba(0, 0, 0, 0.18);
+  --shadow-md: 0 24px 60px -24px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 40px 90px -30px rgba(0, 0, 0, 0.38);
 
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
   --container: 1240px;
@@ -56,7 +60,7 @@ html {
 body {
   margin: 0;
   background: var(--paper);
-  color: var(--ink);
+  color: var(--text);
   font-family: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   font-size: 16px;
   line-height: 1.65;
@@ -94,7 +98,7 @@ h4 {
   line-height: 1.05;
   letter-spacing: -0.02em;
   margin: 0;
-  color: var(--ink);
+  color: var(--text);
 }
 
 p {
@@ -182,12 +186,12 @@ p {
 
 .btn-primary {
   background: var(--orange);
-  color: var(--ink);
+  color: var(--text);
   box-shadow: var(--shadow-sm);
 }
 
 .btn-primary:hover {
-  background: var(--orange-deep);
+  background: #25723a;
   box-shadow: var(--shadow-md);
   transform: translateY(-2px);
 }
@@ -204,12 +208,12 @@ p {
 
 .btn-outline {
   background: transparent;
-  border-color: var(--ink);
-  color: var(--ink);
+  border-color: rgba(255, 255, 255, 0.45);
+  color: var(--text);
 }
 
 .btn-outline:hover {
-  background: var(--ink);
+  background: rgba(255, 255, 255, 0.1);
   color: var(--white);
   transform: translateY(-2px);
 }
@@ -235,7 +239,7 @@ p {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(247, 249, 252, 0.86);
+  background: rgba(10, 10, 11, 0.82);
   backdrop-filter: blur(14px) saturate(140%);
   -webkit-backdrop-filter: blur(14px) saturate(140%);
   border-bottom: 1px solid var(--line);
@@ -257,14 +261,14 @@ p {
   font-weight: 800;
   font-size: 1.05rem;
   letter-spacing: -0.01em;
-  color: var(--ink);
+  color: var(--text);
   flex-shrink: 0;
 }
 
 .brand svg {
   width: 26px;
   height: 34px;
-  color: var(--ink);
+  color: var(--text);
 }
 
 .brand-name {
@@ -291,14 +295,14 @@ p {
   border-radius: var(--radius-pill);
   font-weight: 600;
   font-size: 0.95rem;
-  color: var(--ink-soft);
+  color: var(--text-soft);
   transition: background-color 0.25s var(--ease), color 0.25s var(--ease);
 }
 
 .nav-link:hover,
 .nav-link[aria-expanded="true"] {
   background: var(--paper-alt);
-  color: var(--ink);
+  color: var(--text);
 }
 
 .nav-link svg {
@@ -321,7 +325,7 @@ p {
   display: none;
   font-weight: 700;
   font-size: 0.92rem;
-  color: var(--ink-soft);
+  color: var(--text-soft);
 }
 
 .nav-cta {
@@ -352,7 +356,7 @@ p {
   left: 50%;
   transform: translate(-50%, 8px);
   width: min(760px, 86vw);
-  background: var(--white);
+  background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-lg);
@@ -393,7 +397,7 @@ p {
   display: block;
   padding: 10px 0;
   font-weight: 600;
-  color: var(--ink-soft);
+  color: var(--text-soft);
   border-bottom: 1px solid transparent;
   transition: color 0.2s var(--ease), padding-left 0.2s var(--ease);
 }
@@ -416,7 +420,7 @@ p {
 .mega-foot a {
   font-weight: 700;
   font-size: 0.92rem;
-  color: var(--ink);
+  color: var(--text);
 }
 
 .mega-foot a:hover {
@@ -433,7 +437,7 @@ p {
   height: 42px;
   border-radius: var(--radius-sm);
   border: 1.5px solid var(--line);
-  background: var(--white);
+  background: var(--surface);
 }
 
 .nav-toggle svg {
@@ -573,7 +577,7 @@ p {
   font-family: "Archivo", sans-serif;
   font-size: 1.7rem;
   font-weight: 800;
-  color: var(--ink);
+  color: var(--text);
 }
 
 .hero-stat span {
@@ -652,7 +656,7 @@ p {
   position: absolute;
   left: -20px;
   bottom: -20px;
-  background: var(--white);
+  background: var(--surface);
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-md);
   padding: 18px 20px;
@@ -723,7 +727,7 @@ p {
   display: flex;
   align-items: center;
   padding-block: 0;
-  background: var(--ink);
+  background: var(--black);
 }
 
 .corridor {
@@ -734,8 +738,8 @@ p {
 .hero-scrim {
   position: absolute;
   inset: 0;
-  background: radial-gradient(60% 60% at 50% 45%, rgba(6, 30, 64, 0.04), rgba(6, 30, 64, 0.14) 75%),
-    linear-gradient(180deg, rgba(6, 30, 64, 0.07), rgba(6, 30, 64, 0.12) 70%, rgba(6, 30, 64, 0.18));
+  background: radial-gradient(60% 60% at 50% 45%, rgba(0, 0, 0, 0.04), rgba(0, 0, 0, 0.14) 75%),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.07), rgba(0, 0, 0, 0.12) 70%, rgba(0, 0, 0, 0.18));
   pointer-events: none;
 }
 
@@ -754,7 +758,7 @@ p {
 
 .hero-corridor-content h1 {
   color: var(--white);
-  text-shadow: 0 1px 3px rgba(6, 30, 64, 0.85), 0 4px 26px rgba(6, 30, 64, 0.7);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85), 0 4px 26px rgba(0, 0, 0, 0.7);
 }
 
 .hero-corridor-content h1 em {
@@ -764,7 +768,7 @@ p {
 .hero-corridor-content .hero-sub {
   color: rgba(255, 255, 255, 0.94);
   margin-inline: auto;
-  text-shadow: 0 1px 3px rgba(6, 30, 64, 0.85), 0 3px 18px rgba(6, 30, 64, 0.75);
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.85), 0 3px 18px rgba(0, 0, 0, 0.75);
 }
 
 /* ------------------------- Logo strip / trust ------------------------- */
@@ -789,7 +793,7 @@ p {
   gap: 10px;
   font-weight: 700;
   font-size: 0.9rem;
-  color: var(--ink-soft);
+  color: var(--text-soft);
 }
 
 .trust-item svg {
@@ -828,7 +832,7 @@ p {
   padding: 30px;
   min-height: 240px;
   border-radius: var(--radius-lg);
-  background: var(--white);
+  background: var(--surface);
   border: 1px solid var(--line);
   overflow: hidden;
   transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease), border-color 0.4s var(--ease);
@@ -874,7 +878,7 @@ p {
   font-family: "Archivo", sans-serif;
   font-weight: 700;
   font-size: 0.88rem;
-  color: var(--ink);
+  color: var(--text);
 }
 
 .tile-link svg {
@@ -889,7 +893,7 @@ p {
 
 .tile--dark {
   background: var(--ink);
-  border-color: var(--ink);
+  border-color: var(--text);
   color: var(--white);
 }
 
@@ -949,7 +953,7 @@ p {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(180deg, rgba(6, 30, 64, 0.08) 0%, rgba(6, 30, 64, 0.32) 45%, rgba(6, 30, 64, 0.92) 100%);
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.08) 0%, rgba(0, 0, 0, 0.32) 45%, rgba(0, 0, 0, 0.92) 100%);
 }
 
 .tile--photo .tile-icon {
@@ -1004,7 +1008,7 @@ p {
 .value-card {
   padding: 30px;
   border-radius: var(--radius-lg);
-  background: var(--white);
+  background: var(--surface);
   border: 1px solid var(--line);
 }
 
@@ -1014,12 +1018,12 @@ p {
 }
 
 .value-card.is-orange * {
-  color: var(--ink);
+  color: var(--white);
 }
 
 .value-card.is-ink {
   background: var(--ink);
-  border-color: var(--ink);
+  border-color: var(--text);
 }
 
 .value-card.is-ink h3,
@@ -1125,7 +1129,7 @@ p {
 .quote-card {
   width: min(400px, 84vw);
   flex-shrink: 0;
-  background: var(--white);
+  background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   padding: 28px;
@@ -1145,7 +1149,7 @@ p {
 .quote-card p {
   margin-top: 16px;
   font-size: 1.02rem;
-  color: var(--ink-soft);
+  color: var(--text-soft);
   line-height: 1.55;
 }
 
@@ -1250,7 +1254,7 @@ p {
 }
 
 .check-item span {
-  color: var(--ink-soft);
+  color: var(--text-soft);
   font-size: 0.98rem;
 }
 
@@ -1336,7 +1340,7 @@ p {
 .service-nav {
   border-radius: var(--radius-lg);
   border: 1px solid var(--line);
-  background: var(--white);
+  background: var(--surface);
   padding: 20px;
 }
 
@@ -1359,7 +1363,7 @@ p {
   border-radius: var(--radius-sm);
   font-weight: 600;
   font-size: 0.94rem;
-  color: var(--ink-soft);
+  color: var(--text-soft);
 }
 
 .service-nav a svg {
@@ -1397,7 +1401,7 @@ p {
   font-family: "Archivo", sans-serif;
   font-weight: 700;
   font-size: 1.05rem;
-  color: var(--ink);
+  color: var(--text);
 }
 
 .faq-q svg {
@@ -1427,7 +1431,7 @@ p {
 /* ---------------------------- Forms ---------------------------- */
 
 .form-card {
-  background: var(--white);
+  background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   padding: clamp(24px, 4vw, 44px);
@@ -1455,7 +1459,7 @@ p {
 .field label {
   font-weight: 700;
   font-size: 0.9rem;
-  color: var(--ink);
+  color: var(--text);
 }
 
 .field .optional {
@@ -1471,7 +1475,7 @@ p {
   border-radius: var(--radius-sm);
   border: 1.5px solid var(--line);
   background: var(--paper);
-  color: var(--ink);
+  color: var(--text);
   transition: border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
 }
 
@@ -1639,7 +1643,8 @@ p {
 /* ---------------------------- Footer ---------------------------- */
 
 .site-footer {
-  background: var(--ink);
+  background: var(--black);
+  border-top: 1px solid var(--line);
   color: rgba(255, 255, 255, 0.75);
   padding-block: 64px 32px;
 }
@@ -1776,4 +1781,23 @@ p {
 html,
 body {
   overflow-x: clip;
+}
+
+/* Fond noir : réglages complémentaires */
+::selection { background: var(--orange); color: var(--white); }
+input, select, textarea { color-scheme: dark; }
+
+button.nav-link {
+  background: transparent;
+  border: 0;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.btn-dark {
+  background: #0d3d78;
+}
+
+.btn-dark:hover {
+  background: #145099;
 }
