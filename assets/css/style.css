@@ -1801,3 +1801,25 @@ button.nav-link {
 .btn-dark:hover {
   background: #145099;
 }
+
+.service-group-title {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 48px 0 20px;
+  font-family: "Archivo", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.service-group-title::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+
+.section-head + .service-group-title {
+  margin-top: 8px;
+}
